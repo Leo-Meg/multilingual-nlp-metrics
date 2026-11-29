@@ -5,7 +5,7 @@ N-gram models, BLEU and decoding, written with no dependencies, to answer a ques
 **Léo Mégret**  
 MSc Computational Linguistics, Université Paris Cité
 
-> **Repository status** — step 2 of 3.
+> **Repository status** — step 3 of 3.
 
 ---
 
@@ -30,8 +30,9 @@ in ten years.
 |---|---|---|---:|---|
 | **1** | N-gram language models and perplexity | `src/corpus.py`, `src/ngrammes.py` | 18 | [`ngrammes-et-perplexite`](notes/ngrammes-et-perplexite.md) |
 | **2** | BLEU: implementing the metric, then breaking it | `src/bleu.py` | 16 | [`bleu`](notes/bleu.md) |
+| **3** | Decoding, and the beam search curse | `src/decodage.py` | 17 | [`decodage`](notes/decodage.md) |
 
-**34** tests in total.
+**51** tests in total.
 
 ---
 
@@ -43,15 +44,19 @@ Turkish gets the *best* perplexity (2.7) although it is the hardest language her
 **2. BLEU: implementing the metric, then breaking it**  
 720 word permutations of one sentence average a BLEU of 75.22. The metric is largely blind to word order, which is exactly what it is used to judge.
 
+**3. Decoding, and the beam search curse**  
+A wider beam finds a more probable sequence and a worse translation. Length normalisation is not a trick; it is a correction of the objective.
+
 ---
 
 ## Running it
 
 ```bash
-python -m src.bleu
+python -m src.decodage
 
 python -m tests.test_ngrammes
 python -m tests.test_bleu
+python -m tests.test_decodage
 ```
 
 ---
