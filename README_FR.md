@@ -5,7 +5,7 @@ Modèles n-grammes, BLEU et décodage, écrits sans aucune dépendance, pour ré
 **Léo Mégret**  
 Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 3 sur 3.
+> **État du dépôt** — étape 2 sur 3.
 
 ---
 
@@ -30,9 +30,8 @@ ordinateur portable et reste exécutable dans dix ans.
 |---|---|---|---:|---|
 | **1** | Modèles de langue n-grammes et perplexité | `src/corpus.py`, `src/ngrammes.py` | 18 | [`ngrammes-et-perplexite`](notes/ngrammes-et-perplexite.md) |
 | **2** | BLEU : implémenter la métrique, puis la casser | `src/bleu.py` | 16 | [`bleu`](notes/bleu.md) |
-| **3** | Le décodage, et la « malédiction du faisceau » | `src/decodage.py` | 17 | [`decodage`](notes/decodage.md) |
 
-**51** tests au total.
+**34** tests au total.
 
 ---
 
@@ -44,19 +43,15 @@ Le turc obtient la *meilleure* perplexité (2,7) alors que c'est la langue la pl
 **2. BLEU : implémenter la métrique, puis la casser**  
 720 permutations des mots d'une même phrase donnent un BLEU moyen de 75,22. La métrique est largement aveugle à l'ordre des mots, c'est-à-dire à ce qu'on lui demande de juger.
 
-**3. Le décodage, et la « malédiction du faisceau »**  
-Un faisceau plus large trouve une séquence plus probable et une traduction moins bonne. La normalisation par la longueur n'est pas une astuce, c'est une correction de l'objectif.
-
 ---
 
 ## Lancer le code
 
 ```bash
-python -m src.decodage
+python -m src.bleu
 
 python -m tests.test_ngrammes
 python -m tests.test_bleu
-python -m tests.test_decodage
 ```
 
 ---
