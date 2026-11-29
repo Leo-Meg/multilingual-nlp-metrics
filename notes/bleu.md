@@ -2,7 +2,7 @@
 
 > Étape 2 sur 3 du dépôt.
 
-> **Où j'en suis.** La étape 1 a montré qu'une perplexité ne se compare pas.
+> **Où j'en suis.** L'étape 1 a montré qu'une perplexité ne se compare pas.
 > Cette étape s'attaque à la métrique la plus utilisée du TAL, et répare
 > quelque chose, les trois questions les plus importantes de mon TP de M2
 > étaient restées **sans réponse écrite** dans mon rendu.
